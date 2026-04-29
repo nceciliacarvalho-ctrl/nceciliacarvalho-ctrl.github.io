@@ -12,12 +12,6 @@ Strategy and product professional with experience in growth equity, venture-back
 
 ## Experience
 
-**Analyst, Product & Strategy** · RANQIA · Mar 2026 – Present
-*Latin American platform focused on Generative Engine Optimization (GEO) and Agentic Commerce*
-- Lead development of a product implementation playbook for marketing agencies
-- Support 5 key accounts across strategic customers
-- Assist founding team in fundraising and investor relations
-
 **Investment Analyst** · Bridge One Capital · Jan 2023 – Apr 2025
 *Growth Equity fund, R$ 350M under management*
 - Sourced and analyzed 30+ investment opportunities (BRL 25–100M range)
